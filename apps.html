@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도희아빠가 만드는 앱 — dW_Slim · dW_Mirror · dW_Rotation · dW_Bluetalk · PC 도구</title>
+<meta name="description" content="dW_Calendar+를 만드는 도희아빠가 함께 만드는 앱들. 사진·동영상 줄이기(dW_Slim), 화면 미러링(dW_Mirror), 화면 회전(dW_Rotation), 대화방(dW_Bluetalk), PC 문서·이미지 도구.">
+<meta name="theme-color" content="#16264a">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dwcalendarplus.com/apps.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="dW_Calendar+">
+<meta property="og:title" content="도희아빠가 만드는 앱">
+<meta property="og:description" content="사진·동영상 줄이기, 화면 미러링, 화면 회전, 대화방, PC 문서·이미지 도구. dW_Calendar+를 만드는 도희아빠의 앱들.">
+<meta property="og:url" content="https://dwcalendarplus.com/apps.html">
+<meta property="og:image" content="https://dwcalendarplus.com/feature.png">
+<link rel="icon" href="icon.png?v=9" type="image/png">
+<link rel="apple-touch-icon" href="icon.png?v=9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#16264a;--navy2:#0e1a30;--gold:#f5b428;--blue:#2f6bff;
+  --ink:#16202f;--sub:#5a6375;--line:#e2e6ee;--bg:#f6f7fa;--card:#fff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.75 "IBM Plex Sans KR",system-ui,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+a{color:var(--blue)}
+.wrap{max-width:940px;margin:0 auto;padding:0 clamp(16px,4vw,22px)}
+
+header.site{background:linear-gradient(158deg,#0b1428,#16264a 70%,#1b3163);color:#fff;padding:22px 0 46px}
+header.site .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header.site .brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:19px;color:#fff;text-decoration:none}
+header.site .brand img{width:34px;height:34px;border-radius:10px}
+header.site .brand b{color:var(--gold)}
+header.site .bar a.back{color:#cfe0ff;font-size:14px;text-decoration:none;border-bottom:1px solid rgba(207,224,255,.4)}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.22;margin:30px 0 10px;letter-spacing:-.01em}
+header.site p.lead{margin:0;color:#c9d2e6;font-size:16px;max-width:44em}
+
+main{padding:8px 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.chips a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:#3f4a5e;text-decoration:none}
+.chips a:hover{border-color:var(--blue);color:var(--blue)}
+
+article.app{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3.4vw,30px);margin-top:18px;scroll-margin-top:18px}
+article.app:first-of-type{margin-top:26px}
+.app-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.badge{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-family:"Do Hyeon",sans-serif;font-size:20px;color:#fff;background:linear-gradient(150deg,#2f6bff,#173a96);flex:none}
+.app h2{font-family:"Do Hyeon",sans-serif;font-weight:400;font-size:clamp(21px,2.6vw,26px);margin:0;letter-spacing:.2px}
+.tag{font-size:12.5px;color:#5a6375;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:#f3f5f9}
+.tag.android{color:#0b6b3a;border-color:#c9e8d5;background:#f1fbf5}
+.tag.pc{color:#1b3f8f;border-color:#cfdcff;background:#f3f7ff}
+.app p{font-size:15.5px;color:#33405a;margin:14px 0 0}
+.app p .l{display:block}
+.app .note{font-size:13.5px;color:#7a8398;margin-top:12px}
+.app .note a{color:#5a6375}
+
+.cta{margin:34px 0 10px;background:#eef1f7;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;gap:14px 22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta p{margin:0;font-size:15px;color:#33405a}
+.cta a.btn{background:var(--navy);color:#fff;text-decoration:none;border-radius:12px;padding:11px 18px;font-weight:600;font-size:15px}
+
+footer.site{background:var(--navy2);color:#a9b8d6;font-size:14px;padding:34px 0 44px;margin-top:20px}
+footer.site .row{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+footer.site a{color:#cfdaef;text-decoration:none;border-bottom:1px solid rgba(207,218,239,.28)}
+footer.site a:hover{color:#fff}
+footer.site .fin{margin-top:16px;font-size:12.5px;color:#7d8cae}
+@media (max-width:600px){
+  .app p{font-size:15px}
+  .badge{width:40px;height:40px;border-radius:12px}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="./"><img src="icon.png?v=9" alt="" width="34" height="34"><span>dW_Calendar<b>+</b></span></a>
+      <a class="back" href="./">dW_Calendar+ 소개로 →</a>
+    </div>
+    <h1>도희아빠가 만드는 앱</h1>
+    <p class="lead">달력 하나로 시작해, 생활에서 자꾸 걸리는 것들을 직접 만들어 씁니다. 아래는 dW_Calendar+와 함께 만든 앱들입니다.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="chips" aria-label="앱 바로 가기">
+    <a href="#slim">dW_Slim</a>
+    <a href="#mirror">dW_Mirror</a>
+    <a href="#rotation">dW_Rotation</a>
+    <a href="#bluetalk">dW_Bluetalk</a>
+    <a href="#pc">PC 문서·이미지 도구</a>
+  </nav>
+
+  <article class="app" id="slim">
+    <div class="app-head">
+      <span class="badge" aria-hidden="true">S</span>
+      <h2>dW_Slim</h2>
+      <span class="tag android">안드로이드</span>
+    </div>
+    <p>
+      <span class="l">사진 여러 장과 동영상을 한 번에 가볍게 줄여 줍니다.</span>
+      <span class="l">사진은 촬영 위치·촬영 정보를 그대로 두고, 동영상은 해상도와 압축 정도를 골라 줄입니다.</span>
+      <span class="l">화면을 꺼도 알림바 진행률로 끝까지 줄여 줍니다.</span>
+    </p>
+    <p class="note">사진·동영상이 많아 저장 공간이 부족할 때, 보낼 파일이 너무 클 때.</p>
+  </article>
+
+  <article class="app" id="mirror">
+    <div class="app-head">
+      <span class="badge" aria-hidden="true">M</span>
+      <h2>dW_Mirror</h2>
+      <span class="tag android">안드로이드</span>
+      <span class="tag pc">Windows</span>
+    </div>
+    <p>
+      <span class="l">폰 화면을 PC로, PC 화면을 폰으로 보여 줍니다.</span>
+      <span class="l">같은 와이파이에서는 바로 붙고, 멀리 있어도 고정 코드나 일회용 6자리로 이어집니다.</span>
+      <span class="l">상대 폰 화면을 직접 눌러 조작하고, 파일과 클립보드도 주고받습니다.</span>
+    </p>
+    <p class="note">부모님 폰을 대신 봐 드릴 때, 회의 화면을 폰으로 볼 때.</p>
+  </article>
+
+  <article class="app" id="rotation">
+    <div class="app-head">
+      <span class="badge" aria-hidden="true">R</span>
+      <h2>dW_Rotation</h2>
+      <span class="tag android">안드로이드</span>
+    </div>
+    <p>
+      <span class="l">알림창과 빠른 설정에서 화면을 세로·가로·90°로 바로 돌립니다.</span>
+      <span class="l">흔들기나 화면 위 점을 눌러도 돌아가고, 방향과 흔들기 강도를 정해 둘 수 있습니다.</span>
+      <span class="l">세로로 고정된 앱도 원하는 방향으로 쓸 수 있게 해 줍니다.</span>
+    </p>
+    <p class="note">차 안 거치대, 태블릿, 눕혀서 보는 앱에.</p>
+  </article>
+
+  <article class="app" id="bluetalk">
+    <div class="app-head">
+      <span class="badge" aria-hidden="true">B</span>
+      <h2>dW_Bluetalk</h2>
+      <span class="tag android">안드로이드</span>
+    </div>
+    <p>
+      <span class="l">방 아이디와 비밀번호만 넣으면 바로 들어가는 대화방입니다.</span>
+      <span class="l">전화번호도 가입도 필요 없고, 같은 방 사람끼리만 대화가 보입니다.</span>
+      <span class="l">사진과 파일을 주고받고, 보낸 말은 모두에게서 지울 수 있습니다.</span>
+    </p>
+    <p class="note">가족·동호회처럼 작은 방에서 잠깐 이야기할 때.</p>
+  </article>
+
+  <article class="app" id="pc">
+    <div class="app-head">
+      <span class="badge" aria-hidden="true">P</span>
+      <h2>PC 문서·이미지 도구</h2>
+      <span class="tag pc">Windows</span>
+    </div>
+    <p>
+      <span class="l">Windows에서 쓰는 작은 도구 모음입니다.</span>
+      <span class="l">화면 캡처, PDF 편집, 압축, 이미지 보기와 변환을 각각 가벼운 프로그램으로 나눠 만들었습니다.</span>
+      <span class="l">필요한 것만 골라 쓰고, 불편한 점은 프로그램 안 의견 보내기로 바로 전할 수 있습니다.</span>
+    </p>
+    <p class="note">회사 PC에 무거운 프로그램을 깔기 어려울 때.</p>
+  </article>
+
+  <div class="cta">
+    <p>지금은 <strong>dW_Calendar+</strong>를 Google Play에 올릴 준비를 하고 있습니다. 다른 앱도 순서대로 다듬고 있습니다.</p>
+    <a class="btn" href="./">dW_Calendar+ 보기</a>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="row">
+      <span><strong>도희아빠</strong>가 만듭니다.</span>
+      <span>문의 <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></span>
+    </div>
+    <p class="fin">© 2026 dW_Calendar+ · Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>
